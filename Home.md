@@ -1,5 +1,9 @@
 # Kedi Gucuk bot kullanım kılavuzu
 
+```py
+print("test")
+```
+
 Bu kılavuzda öğrenecekleriniz:
 * Komutlar
 * Komutların nasıl çalıştığı
