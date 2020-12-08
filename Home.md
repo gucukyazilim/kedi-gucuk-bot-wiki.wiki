@@ -1,9 +1,9 @@
 # Kedi Gucuk bot kullanım kılavuzu
 
 Bu kılavuzda öğrenecekleriniz:
-*** Komutlar**
-*** Komutların nasıl çalıştığı**
-*** Ve bot hakkında detaylar**
+* **Komutlar**
+* **Komutların nasıl çalıştığı**
+* **Ve bot hakkında detaylar**
 
 
 ***
